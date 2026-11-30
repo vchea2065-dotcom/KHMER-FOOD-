@@ -1,0 +1,6 @@
+{
+  "name": "Sovannaphum Khmer Kitchen",
+  "description": "Authentic Cambodian dining featuring traditional Khmer cuisine, interactive menu ordering, gallery, Google Maps location, and owner management portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
